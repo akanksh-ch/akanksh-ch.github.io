@@ -14,6 +14,6 @@ If you are developing a production application, we recommend using TypeScript wi
 # Todo
 
 - [ ] Copy github theme.
-- [ ] Sort repos by last updated
+- [x] Sort repos by last updated
 - [ ] Use github repo tags (topics)
 - [ ] Show language composition with https://api.github.com/repos/OWNER/REPO/languages, [learn more](https://docs.github.com/en/rest/repos/repos?apiVersion=2022-11-28#list-repository-languages).
