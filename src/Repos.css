@@ -1,0 +1,18 @@
+.repos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr));
+    gap: 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.repos > li {
+    display: flex;
+    border: 1px solid var(--line);
+}
+
+.repos > li:hover,
+.repos > li:focus-within {
+    border-color: var(--fg);
+}
