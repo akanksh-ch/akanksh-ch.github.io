@@ -1,27 +1,31 @@
-.repos {
+.repo {
     display: flex;
-    flex-direction: row;
-    flex-wrap: wrap;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+    padding: 1rem;
+    overflow-wrap: anywhere;
 }
 
-.repos > li {
-    list-style-type: none;
-    margin: 1rem;
-    min-width: 15rem;
-    max-width: 15rem;
-    text-wrap: pretty;
-
-    /* Following code block thanks to https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/border-image#rounded_borders */
-    border: 2px solid transparent;
-    padding: 20px;
-    border-radius: 1rem;
-    background-image:
-    linear-gradient(hsl(0, 0%, 15%), hsl(0, 0%, 15%)), linear-gradient(135deg, rgb(222, 0, 222) 66%, rgba(0, 0, 0, 0));
-    background-origin: border-box;
-    background-clip: padding-box, border-box;
+.repo a {
+    font-weight: 700;
+    text-decoration: none;
 }
 
-a {
-    color: white;
-    font-weight: bold;
+.repo a:hover {
+    text-decoration: underline;
+}
+
+.repo p {
+    flex: 1;
+    margin: 0.5rem 0;
+    font-size: 0.875rem;
+    color: var(--dim);
+}
+
+.repo footer {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.8rem;
+    color: var(--dim);
 }

@@ -1,11 +1,50 @@
-@media (prefers-color-scheme: dark) {
-    body {
-        background-color: hsl(0, 0%, 15%);
-        color: white;
-    }
+@font-face {
+    font-family: 'JetBrainsMono NF';
+    src: url('./fonts/JetBrainsMonoNF-Regular.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'JetBrainsMono NF';
+    src: url('./fonts/JetBrainsMonoNF-Bold.woff2') format('woff2');
+    font-weight: 700;
+    font-display: swap;
+}
+
+:root {
+    color-scheme: dark;
+    --bg: #000;
+    --fg: #d0d0d0;
+    --dim: #808080;
+    --line: #333;
 }
 
 body {
     margin: 0;
-    padding: 0;
+    background: var(--bg);
+    color: var(--fg);
+    font-family: 'JetBrainsMono NF', monospace;
+    line-height: 1.6;
+}
+
+#root {
+    max-width: 64rem;
+    margin: 0 auto;
+    padding: 2rem 1rem;
+}
+
+a {
+    color: inherit;
+}
+
+.prompt {
+    font-size: 1rem;
+    font-weight: 400;
+    margin: 2rem 0 1rem;
+}
+
+.prompt::before {
+    content: '❯ ';
+    color: var(--dim);
 }
